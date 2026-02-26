@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AEOS is an intelligent energy operations system with analytics, ML-based correction, and industrial reporting.">
+  <title>AEOS | Adaptive Energy Operations System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="AEOS home">
+      <span class="brand-mark">AE</span>
+      <span class="brand-text">AEOS</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#api">API</a>
+      <a href="#deploy">Deploy</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero reveal">
+      <p class="eyebrow">Adaptive Energy Operations System</p>
+      <h1>Operate smarter energy systems with adaptive correction and live analytics.</h1>
+      <p class="hero-copy">
+        AEOS combines machine-level monitoring, anomaly detection, and self-learning bit correction into one operational platform for industrial energy teams.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#features">Explore Features</a>
+        <a class="btn btn-ghost" href="#deploy">Deploy on Vercel</a>
+      </div>
+      <ul class="hero-stats" aria-label="Platform highlights">
+        <li>
+          <strong>8+</strong>
+          <span>Core capabilities</span>
+        </li>
+        <li>
+          <strong>Real-time</strong>
+          <span>Machine insights</span>
+        </li>
+        <li>
+          <strong>REST API</strong>
+          <span>Integration-ready</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="features" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">Feature Set</p>
+        <h2>Built for practical operations and technical depth</h2>
+      </div>
+      <div class="grid cards">
+        <article class="card">
+          <h3>CSV + Manual Entry</h3>
+          <p>Upload historical datasets or add live operational records with machine metadata and status.</p>
+        </article>
+        <article class="card">
+          <h3>Multi-Machine Analytics</h3>
+          <p>Compare consumption trends across assets with per-machine and global statistics.</p>
+        </article>
+        <article class="card">
+          <h3>Adaptive Bit Correction</h3>
+          <p>Self-learning correction profiles improve data quality as more machine behavior is observed.</p>
+        </article>
+        <article class="card">
+          <h3>Anomaly + Forecasting</h3>
+          <p>Detect outliers early and forecast usage patterns to support maintenance planning.</p>
+        </article>
+        <article class="card">
+          <h3>Reliability Scoring</h3>
+          <p>Track confidence and operational health metrics to prioritize high-risk equipment.</p>
+        </article>
+        <article class="card">
+          <h3>Report Exports</h3>
+          <p>Generate HTML, JSON, and CSV outputs for operations, audits, and downstream tooling.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="workflow" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">Workflow</p>
+        <h2>From raw records to corrective action</h2>
+      </div>
+      <ol class="workflow">
+        <li>
+          <span class="step">1</span>
+          <div>
+            <h3>Ingest Data</h3>
+            <p>Upload energy datasets or capture manual readings from field operators.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step">2</span>
+          <div>
+            <h3>Analyze Patterns</h3>
+            <p>AEOS computes consumption stats, machine segmentation, and anomalies.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step">3</span>
+          <div>
+            <h3>Apply Adaptive Correction</h3>
+            <p>The ML correction engine tunes machine-specific factors and updates reliability scores.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step">4</span>
+          <div>
+            <h3>Report + Decide</h3>
+            <p>Export reports and act on recommendation outputs for maintenance and planning.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="api" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">API Surface</p>
+        <h2>Backend endpoints your frontend can call</h2>
+      </div>
+      <div class="api-table" role="region" aria-label="API endpoint table">
+        <table>
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Endpoint</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>POST</td><td>/api/energy/upload</td><td>Upload CSV records</td></tr>
+            <tr><td>POST</td><td>/api/energy/record</td><td>Add a single manual record</td></tr>
+            <tr><td>GET</td><td>/api/energy/records</td><td>List all records</td></tr>
+            <tr><td>GET</td><td>/api/energy/statistics</td><td>Global statistics</td></tr>
+            <tr><td>GET</td><td>/api/energy/statistics/byMachine</td><td>Machine-level stats</td></tr>
+            <tr><td>POST</td><td>/api/energy/machine</td><td>Register machine metadata</td></tr>
+            <tr><td>GET</td><td>/api/energy/machines</td><td>List machines</td></tr>
+            <tr><td>POST</td><td>/api/energy/clear</td><td>Clear dataset</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="deploy" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">Deployment</p>
+        <h2>Deploy this website on Vercel in minutes</h2>
+      </div>
+      <div class="deploy-card">
+        <ol>
+          <li>Push this repository to GitHub.</li>
+          <li>In Vercel, import the repo and set <code>website</code> as the Root Directory.</li>
+          <li>Deploy with framework preset <code>Other</code> (static site, no build command required).</li>
+          <li>If this site later calls your backend, set <code>API_BASE_URL</code> in Vercel Environment Variables.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer reveal">
+    <p>AEOS | Adaptive Energy Operations System</p>
+    <p>&copy; <span id="year"></span> Industrial Energy Intelligence</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
